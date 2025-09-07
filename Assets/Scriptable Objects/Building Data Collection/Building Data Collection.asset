@@ -1,0 +1,325 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aae899e4745be0d4b98ff7b7c6b0fe61, type: 3}
+  m_Name: Building Data Collection
+  m_EditorClassIdentifier: 
+  buildingsList:
+  - footprint: 0
+    floorHeight: 1
+    prefabs:
+    - {fileID: 44108099080128329, guid: 0c7d3fca916914c479dfc3757739ed97, type: 3}
+  - footprint: 0
+    floorHeight: 2
+    prefabs:
+    - {fileID: 1133099305586037742, guid: 20f9201d51fda9249a3d13f24f38954d, type: 3}
+  - footprint: 0
+    floorHeight: 3
+    prefabs:
+    - {fileID: 6579208197322767966, guid: a862fe4538b001645b599bc8594fe297, type: 3}
+    - {fileID: 517595461375920961, guid: 359ada10c035dd944973ee14229441ed, type: 3}
+  - footprint: 0
+    floorHeight: 4
+    prefabs:
+    - {fileID: 3119679017739989877, guid: 27b10bd1cbbc10d4baee5c3169c8f734, type: 3}
+  - footprint: 0
+    floorHeight: 5
+    prefabs:
+    - {fileID: 1466047134661526287, guid: 5c97d159a89a74d4bb9cb70dc9dd4fef, type: 3}
+  - footprint: 0
+    floorHeight: 6
+    prefabs:
+    - {fileID: 5391938374349033205, guid: 657172d1001e67b4dbfa654a52687712, type: 3}
+  - footprint: 0
+    floorHeight: 7
+    prefabs:
+    - {fileID: 2677135424838502944, guid: 189ad5bf968770f408ca330ba3f72441, type: 3}
+  - footprint: 1
+    floorHeight: 1
+    prefabs:
+    - {fileID: 2636922656497645557, guid: a63f0da4b7a751e4ca3683249426df83, type: 3}
+  - footprint: 1
+    floorHeight: 2
+    prefabs:
+    - {fileID: 4438611974677226972, guid: 1b8ee6d8e63e2544292177572f8615f4, type: 3}
+  - footprint: 1
+    floorHeight: 3
+    prefabs:
+    - {fileID: 2030963071949808116, guid: 227e571c756ad434abeca7a2215c7e1b, type: 3}
+  - footprint: 1
+    floorHeight: 4
+    prefabs:
+    - {fileID: 3588994550874078988, guid: d729bdbc3b243d14f8426e676fd91acf, type: 3}
+    - {fileID: 2796028116911114454, guid: 59f221219280803488c4d22802d3473e, type: 3}
+  - footprint: 1
+    floorHeight: 5
+    prefabs:
+    - {fileID: 731905584732401900, guid: 92fee07722d41f84ca8890a9cac5f7a7, type: 3}
+  - footprint: 1
+    floorHeight: 6
+    prefabs:
+    - {fileID: 3502353602931837796, guid: 570367e125a7fbd45a130780e45cedf3, type: 3}
+  - footprint: 1
+    floorHeight: 7
+    prefabs:
+    - {fileID: 290135187191148600, guid: ddc358bfa356274428c7d12dd4700ebe, type: 3}
+  - footprint: 2
+    floorHeight: 1
+    prefabs:
+    - {fileID: 2913050127116035523, guid: 69c43b477a0b4474d96424304c0da2bc, type: 3}
+  - footprint: 2
+    floorHeight: 2
+    prefabs:
+    - {fileID: 4502159406538598474, guid: 4ef7c741508d5354d8fa644edae30cd0, type: 3}
+  - footprint: 2
+    floorHeight: 3
+    prefabs:
+    - {fileID: 2450556188066134029, guid: 44c649b5d6c0c6a42b364472e10d9f7d, type: 3}
+  - footprint: 2
+    floorHeight: 4
+    prefabs:
+    - {fileID: 6318098857630900496, guid: ce1650085ba644d48b29a071cfe9e0e0, type: 3}
+  - footprint: 2
+    floorHeight: 5
+    prefabs:
+    - {fileID: 3735222355718635123, guid: ddd22f641f1bd5149b92da5432d1b797, type: 3}
+  - footprint: 2
+    floorHeight: 6
+    prefabs:
+    - {fileID: 7756034410455006763, guid: 4999390f64e15954285c431ec4be44c4, type: 3}
+  - footprint: 2
+    floorHeight: 7
+    prefabs:
+    - {fileID: 7776448562260685162, guid: be6d02b8e192b774a84746e0ff71a116, type: 3}
+  - footprint: 3
+    floorHeight: 1
+    prefabs:
+    - {fileID: 4306780740835619824, guid: dbf1ed95d467d9744a23b47e15fd1de3, type: 3}
+  - footprint: 3
+    floorHeight: 2
+    prefabs:
+    - {fileID: 1230280636147177930, guid: e17fe53ed54107c4183c3c9165d35186, type: 3}
+  - footprint: 3
+    floorHeight: 3
+    prefabs:
+    - {fileID: 8690842274036730446, guid: 74c6d4e34beae624eba01e06852d0b9a, type: 3}
+  - footprint: 3
+    floorHeight: 4
+    prefabs:
+    - {fileID: 4032836041156441000, guid: 38ae9c10b8abbc449a7540a4d9140339, type: 3}
+  - footprint: 3
+    floorHeight: 5
+    prefabs:
+    - {fileID: 3965415675377012411, guid: a6f06ad68c8c54a4abacbb48dd7e8bdb, type: 3}
+  - footprint: 3
+    floorHeight: 6
+    prefabs:
+    - {fileID: 2528785185016248606, guid: 9079d2d1b8ac5be4abf034e4e4a956bb, type: 3}
+  - footprint: 3
+    floorHeight: 7
+    prefabs:
+    - {fileID: 2690531835641554844, guid: 8fc7c80d5603af54a9dc38dcb0142f41, type: 3}
+  - footprint: 4
+    floorHeight: 1
+    prefabs:
+    - {fileID: 4047707630100888990, guid: f3f95be16b3480d4c91c02522ed74adb, type: 3}
+  - footprint: 4
+    floorHeight: 2
+    prefabs:
+    - {fileID: 8294558886829049490, guid: 43b8d8520fbc1af4a9b2cbdc49f3f016, type: 3}
+  - footprint: 4
+    floorHeight: 3
+    prefabs:
+    - {fileID: 243052898996663302, guid: 78a7c254585cea6428ff6a4261262f70, type: 3}
+  - footprint: 4
+    floorHeight: 4
+    prefabs:
+    - {fileID: 7215237258472991022, guid: f17304e7ca21e074691959133eccd086, type: 3}
+  - footprint: 4
+    floorHeight: 5
+    prefabs:
+    - {fileID: 182955537716138916, guid: 793a5ce4d3d91a6438982b1fde58f5e2, type: 3}
+  - footprint: 4
+    floorHeight: 6
+    prefabs:
+    - {fileID: 5540394590334362330, guid: 307904e1c961bef44bb223043c74f630, type: 3}
+  - footprint: 4
+    floorHeight: 7
+    prefabs:
+    - {fileID: 3466888350495998557, guid: 7b66b4a78f4027245b6eb961e1e7ad1d, type: 3}
+  - footprint: 5
+    floorHeight: 1
+    prefabs:
+    - {fileID: 6255301153933229365, guid: 8caf7bc8b3fdc6b4aa4e370b92d3a01c, type: 3}
+  - footprint: 5
+    floorHeight: 2
+    prefabs:
+    - {fileID: 4233862433342554779, guid: 5ca448c45d22e524d938c027023f883b, type: 3}
+  - footprint: 5
+    floorHeight: 3
+    prefabs:
+    - {fileID: 4785753311086474117, guid: 3a40e8c9440e8114f8fc52c373dc4d56, type: 3}
+  - footprint: 5
+    floorHeight: 4
+    prefabs:
+    - {fileID: 8798821852014306082, guid: a5a99a22f229ff64ab11ec63a19d825c, type: 3}
+  - footprint: 5
+    floorHeight: 5
+    prefabs:
+    - {fileID: 5339390057644425697, guid: d1ea6aa4904f3c8489eb95a070b1c7dc, type: 3}
+  - footprint: 5
+    floorHeight: 6
+    prefabs:
+    - {fileID: 8114437511332614189, guid: 3f043d9a6f5e919458a094c3a571a14f, type: 3}
+  - footprint: 5
+    floorHeight: 7
+    prefabs:
+    - {fileID: 4148366663693316280, guid: 5d239d381c9501d4381b1b5e62fc2862, type: 3}
+  - footprint: 6
+    floorHeight: 1
+    prefabs:
+    - {fileID: 4032363220107300419, guid: 47c48f623d24ecb43b910d00237fe294, type: 3}
+  - footprint: 6
+    floorHeight: 2
+    prefabs:
+    - {fileID: 1814634253904586674, guid: da4a22239ccec524986ad21fa2996c3e, type: 3}
+  - footprint: 6
+    floorHeight: 3
+    prefabs:
+    - {fileID: 1690056438619996605, guid: 231814cb2b50e434a98ab85add685c71, type: 3}
+  - footprint: 6
+    floorHeight: 4
+    prefabs:
+    - {fileID: 4366805237882602804, guid: 3af2870b8c1dd0c47935de47268a1d66, type: 3}
+  - footprint: 6
+    floorHeight: 5
+    prefabs:
+    - {fileID: 2808178651966607898, guid: e85a77379408a80409d92302703c4c50, type: 3}
+  - footprint: 6
+    floorHeight: 6
+    prefabs:
+    - {fileID: 7072285982888582919, guid: 776d508ec9e4bf245ba0d67911727d17, type: 3}
+  - footprint: 6
+    floorHeight: 7
+    prefabs:
+    - {fileID: 4531765236225680297, guid: 0001ee7191919c7428f41d682142aa13, type: 3}
+  - footprint: 7
+    floorHeight: 1
+    prefabs:
+    - {fileID: 2537841619440922, guid: bb97f3c01b79a914ea702add45bea3d9, type: 3}
+  - footprint: 7
+    floorHeight: 2
+    prefabs:
+    - {fileID: 4636974885693942864, guid: fda4b65018ea6f54a93fa065c0c9822a, type: 3}
+  - footprint: 7
+    floorHeight: 3
+    prefabs:
+    - {fileID: 1531429482573240986, guid: 5547fd64ffba3394792868dbeacd0fd3, type: 3}
+  - footprint: 7
+    floorHeight: 4
+    prefabs:
+    - {fileID: 8927884707983409665, guid: 895a982bc278d2e4bbb26f986fb12cc9, type: 3}
+  - footprint: 7
+    floorHeight: 5
+    prefabs:
+    - {fileID: 803969283715979112, guid: 8b4648001e8eae34c8323cc7b73525ea, type: 3}
+  - footprint: 7
+    floorHeight: 6
+    prefabs:
+    - {fileID: 5344252776635321969, guid: fcd77ae35dcd6494f9a693a7b7f921e3, type: 3}
+  - footprint: 7
+    floorHeight: 7
+    prefabs:
+    - {fileID: 9039778352280060687, guid: e29ee695ea2e66c44878f9fea6edfb32, type: 3}
+  - footprint: 8
+    floorHeight: 1
+    prefabs:
+    - {fileID: 3012934272716139090, guid: 3f5fa719d4e544344a7e2d815e60ab24, type: 3}
+  - footprint: 8
+    floorHeight: 2
+    prefabs:
+    - {fileID: 8020158438557023153, guid: 407dfe1890e83cb49a101b99b5b87b58, type: 3}
+  - footprint: 8
+    floorHeight: 3
+    prefabs:
+    - {fileID: 2028082296069034853, guid: b30e4e4c7f08f6348a7d7e567a4d0d11, type: 3}
+  - footprint: 8
+    floorHeight: 4
+    prefabs:
+    - {fileID: 5508578298857287455, guid: 9df1cc9cdcea091458d27847efdc1099, type: 3}
+  - footprint: 8
+    floorHeight: 5
+    prefabs:
+    - {fileID: 3837142754623420067, guid: 61c5c5fea45e63d409711eab4157c48c, type: 3}
+  - footprint: 8
+    floorHeight: 6
+    prefabs:
+    - {fileID: 1647679414498418624, guid: b04e17d3f19019d4fb934b924fa11679, type: 3}
+  - footprint: 8
+    floorHeight: 7
+    prefabs:
+    - {fileID: 5368232228463672731, guid: a8d1aaeaafa05df4e927713c68572b2c, type: 3}
+  - footprint: 9
+    floorHeight: 1
+    prefabs:
+    - {fileID: 7432785741919608394, guid: 6be9c2f7c139e3c4aa80723a9b477da8, type: 3}
+  - footprint: 9
+    floorHeight: 2
+    prefabs:
+    - {fileID: 3897171057888667169, guid: 6f53d2f7282ffcb46b4dcad1eaa60eb2, type: 3}
+  - footprint: 9
+    floorHeight: 3
+    prefabs:
+    - {fileID: 1764196991095819007, guid: f8e82e6fa6591a54ba810321ca343713, type: 3}
+  - footprint: 9
+    floorHeight: 4
+    prefabs:
+    - {fileID: 5284189517157223336, guid: dd51f8a993702d94382b9111fde6771a, type: 3}
+  - footprint: 9
+    floorHeight: 5
+    prefabs:
+    - {fileID: 8294869899741459995, guid: fa526fb7cb04c894b812bfd936d8746d, type: 3}
+  - footprint: 9
+    floorHeight: 6
+    prefabs:
+    - {fileID: 1032135055436826671, guid: abaaaf1c3732f56498014961e143cba2, type: 3}
+  - footprint: 9
+    floorHeight: 7
+    prefabs:
+    - {fileID: 3501766352719289010, guid: 81785c7886ad957428fbc2c124e6f073, type: 3}
+  - footprint: 10
+    floorHeight: 1
+    prefabs:
+    - {fileID: 20703243398526876, guid: 2381803b3bd3c8c4a8e0442763bbe3c0, type: 3}
+  - footprint: 10
+    floorHeight: 2
+    prefabs:
+    - {fileID: 7921056179117379205, guid: 80ef0ffefb7a52441a280b7d78404aa1, type: 3}
+  - footprint: 10
+    floorHeight: 3
+    prefabs:
+    - {fileID: 1797373658650759750, guid: e6b9f995134c16648831dd14e1f749ba, type: 3}
+  - footprint: 10
+    floorHeight: 4
+    prefabs:
+    - {fileID: 7835202554914490761, guid: b0cc4be3a9349ce459a0cc38bf37fc29, type: 3}
+  - footprint: 10
+    floorHeight: 5
+    prefabs:
+    - {fileID: 1967859624541026954, guid: 5400c53ec870ae848a9ae86e2407212c, type: 3}
+  - footprint: 10
+    floorHeight: 6
+    prefabs:
+    - {fileID: 4985466539951082588, guid: 1793531a495b6e145a6be3187387529a, type: 3}
+  - footprint: 10
+    floorHeight: 7
+    prefabs:
+    - {fileID: 4058106530887190369, guid: d92196a0043ebbb46af3840d43af8129, type: 3}
