@@ -1,25 +1,23 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class BuildingSpawner : MonoBehaviour {
 
-    public int floors;
+    public int floors = 1;
 
-    [SerializeField] BuildingDataCollection data;
-    [SerializeField] FootprintType footprint;
+    [SerializeField] private BuildingDataCollection data;
+    [SerializeField] private FootprintType footprint;
 
-    void Start() {
-        floors = Random.Range(1, 8);
+    private void Start() {
+        if (floors == 0) floors = 1;
         SpawnBuilding();
     }
 
-    void SpawnBuilding() {
-        BuildingData buildingData = data.buildingsList.Find(b => b.footprint == footprint && b.floorHeight == floors);
+    private void SpawnBuilding() {
+        var buildingData = data.buildingsList.Find(b => b.footprint == footprint && b.floorHeight == floors);
         if(buildingData != null) {
             if(buildingData.prefabs.Length > 0) {
-                int index = Random.Range(0, buildingData.prefabs.Length);
-                GameObject prefabToSpawn = buildingData.prefabs[index];
+                var index = Random.Range(0, buildingData.prefabs.Length);
+                var prefabToSpawn = buildingData.prefabs[index];
                 Instantiate(prefabToSpawn, transform.position, transform.rotation, transform.parent);
                 Destroy(gameObject);
             }

@@ -40,6 +40,11 @@ public class TileManager : MonoBehaviour {
             _deadEndRemovalCoroutine = StartCoroutine(nameof(DeadEndRemoval));
             yield return _deadEndRemovalCoroutine;
         }
+
+        if (genOptions.zonedHeights)
+        {
+            yield return ZonedHeight();
+        }
     }
 
     private void Update() {
@@ -247,6 +252,74 @@ public class TileManager : MonoBehaviour {
             }
         }
         _deadEndRemovalCoroutine = null;
+    }
+
+    private IEnumerator ZonedHeight()
+    {
+        var numHotSpots = Random.Range(0, 4);
+        var hotspotPositions = new List<Vector2Int>();
+
+        while (hotspotPositions.Count < numHotSpots)
+        {
+            var x = Random.Range(0, gridSize);
+            var y = Random.Range(0, gridSize);
+
+            if (grid[GetSingleArrayIndex(x, y, gridSize)].bitValue > 0)
+            {
+                var pos = new Vector2Int(x, y);
+                if (!hotspotPositions.Contains(pos))
+                {
+                    hotspotPositions.Add(pos);
+                    grid[GetSingleArrayIndex(x, y, gridSize)].floorHeight = 7;
+                }
+            }
+            yield return null;
+        }
+
+        foreach (var hotspot in hotspotPositions)
+        {
+            for (var offsetY = -1; offsetY <= 1 ; offsetY++)
+            {
+                for (var offsetX = -1; offsetX <= 1; offsetX++)
+                {
+                    if (offsetX == 0 && offsetY == 0) continue;
+                    var myX = hotspot.x + offsetX;
+                    var myY = hotspot.y + offsetY;
+                    if (myX < 0 || myX >= gridSize || myY < 0 || myY >= gridSize) continue;
+                    var tile = grid[GetSingleArrayIndex(myX, myY, gridSize)];
+                    if (tile.floorHeight != 7)
+                        tile.floorHeight = Random.Range(4, 7);
+                    yield return null;
+                }
+            }
+        }
+
+        for (var y = 0; y < gridSize; y++)
+        {
+            for (var x = 0; x < gridSize; x++)
+            {
+                var tile = grid[GetSingleArrayIndex(x, y, gridSize)];
+                if (tile.bitValue > 0 && tile.floorHeight == 1)
+                    tile.floorHeight = Random.Range(1, 4);
+            }
+        }
+
+
+        for (var y = 0; y < gridSize; y++)
+        {
+            for (var x = 0; x < gridSize; x++)
+            {
+                var tile = grid[GetSingleArrayIndex(x, y, gridSize)];
+                if (tile.bitValue <= 0) continue;
+                var goTile = tile.tileObject;
+                var genBlock = goTile.GetComponentInChildren<GenerateBlock>();
+                if (genBlock != null)
+                {
+                    genBlock.floorHeight = tile.floorHeight;
+                }
+            }
+        }
+        yield return null;
     }
 
     private static int GetOppositeBit(int bit)

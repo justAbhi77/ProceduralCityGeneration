@@ -372,6 +372,7 @@ MonoBehaviour:
     checkAdjacentTiles: 1
     pruneEdges: 1
     deadEndRemoval: 0
+    zonedHeights: 1
   grid: []
 --- !u!4 &1945830927
 Transform:

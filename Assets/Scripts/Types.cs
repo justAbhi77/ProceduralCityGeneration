@@ -5,6 +5,7 @@ public class Tile {
     public GameObject tileObject;
     public Vector3 position;
     public int bitValue;
+    public int floorHeight = 1;
     public Tile(GameObject tileObject, Vector3 position, int bitValue) {
         this.tileObject = tileObject;
         this.position = position;
@@ -29,6 +30,7 @@ public class GenerationOptions {
     public bool checkAdjacentTiles;
     public bool pruneEdges;
     public bool deadEndRemoval;
+    public bool zonedHeights;
 }
 
 [System.Serializable]
